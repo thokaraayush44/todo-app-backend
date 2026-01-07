@@ -1,0 +1,4 @@
+# Ignore node modules, environment files, and distribution folders
+node_modules
+.env
+dist
